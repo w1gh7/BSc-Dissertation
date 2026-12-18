@@ -71,8 +71,8 @@ Cinematic 4K composition with dynamic framing
 **Requirements:** Python 3.10+ (tested on 3.13). FFmpeg is bundled through `imageio-ffmpeg`.
 
 ```bash
-git clone https://github.com/Quackerzoid/cm3203-ai-music-video-generator.git
-cd cm3203-ai-music-video-generator
+git clone https://github.com/w1gh7/BSc-Dissertation.git
+cd BSc-Dissertation
 python -m venv venv
 venv\Scripts\activate          # macOS / Linux: source venv/bin/activate
 pip install -r requirements.txt
