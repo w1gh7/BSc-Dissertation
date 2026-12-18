@@ -1,0 +1,8 @@
+PyQt6>=6.6
+moviepy==1.0.3
+textblob>=0.18
+nltk>=3.8
+numpy>=1.26
+scikit-learn>=1.4
+requests>=2.31
+python-dotenv>=1.0

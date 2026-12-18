@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Generated output
+output/
+web-prototype/backend/uploads/
+web-prototype/backend/outputs/
+
+# Media (songs and generated videos are large and often copyrighted)
+*.mp3
+*.wav
+*.mp4
+*.mov
+
+# Node
+node_modules/
+web-prototype/frontend/build/
+web-prototype/frontend/coverage/
+npm-debug.log*
+
+# Editors / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
